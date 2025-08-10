@@ -29,6 +29,6 @@ Metode machine learning yang digunakan adalah random forest regressor, karena:
 
 Fitur yang digunakan adalah semua kolom kecuali kolom (Type, Region, Origin).
 
-Type --> Tidak digunakan karena kolom Type diisi berdasarkan kolom "Make" (Kolom "Make" sendiri merupakan fitur yang terpakai dalam model).
-Region & Origin --> Tidak digunakan karena dinilai (secara pribadi) asal dari mobil nya tidak berpengaruh terhadap harga (dinilai lebih baik untuk melihat spesifikasi dari mobil nya sendiri).
+- Type --> Tidak digunakan karena kolom Type diisi berdasarkan kolom "Make" (Kolom "Make" sendiri merupakan fitur yang terpakai dalam model).
+- Region & Origin --> Tidak digunakan karena dinilai (secara pribadi) asal dari mobil nya tidak berpengaruh terhadap harga (dinilai lebih baik untuk melihat spesifikasi dari mobil nya sendiri).
 
